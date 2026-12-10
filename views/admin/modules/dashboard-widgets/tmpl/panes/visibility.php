@@ -1,7 +1,7 @@
 <script type="text/html" id="tmpl-<?php echo esc_attr( $dialog_id ); ?>-pane-visibility">
 <div class="sui-form-field pstoolkit-visibility-site">
 	<label for="pstoolkit-visibility-site{{data.id}}" class="sui-label"><?php esc_html_e( 'Webseiten Dashboard', 'ub' ); ?></label>
-	<span class="sui-description"><php esc_html_e( 'Wähle aus ob dieses Text-Widget im Webseiten-Dashboard angezeigt werden soll oder nicht.', 'ub' ); ?></span>
+	<span class="sui-description"><?php esc_html_e( 'Wähle aus ob dieses Text-Widget im Webseiten-Dashboard angezeigt werden soll oder nicht.', 'ub' ); ?></span>
 	<div class="sui-side-tabs sui-tabs">
 		<div class="sui-tabs-menu">
 			<label class="sui-tab-item<# if ( 'on' === data.site ) { #> active<# } #>"><input type="radio" name="pstoolkit[site]" value="on" data-name="site" data-tab-menu="pstoolkit-dashboard-widgets-site{{data.id}}-on"<# if ( 'on' === data.site ) { #> checked="checked"<# } #>><?php esc_html_e( 'Anzeigen', 'ub' ); ?></label>

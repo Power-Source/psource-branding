@@ -4173,8 +4173,8 @@ msgid "Liste zurücksetzen"
 msgstr "Reset list"
 
 #: inc/modules/utilities/maintenance.php:225
-msgid "LIVE"
-msgstr "LIVE"
+msgid "Online"
+msgstr "Live"
 
 #: inc/class-pstoolkit-admin.php:2356 inc/modules/admin/bar.php:476
 #: inc/modules/front-end/db-error-page.php:695
@@ -6371,8 +6371,8 @@ msgid "Von E-Mail"
 msgstr "From email"
 
 #: etc/config.php:434
-msgid "Von Header"
-msgstr "From headers"
+msgid "E-Mail-Absender"
+msgstr "Email sender"
 
 #: inc/modules/emails/smtp.php:377
 msgid "Von Kopfzeile"

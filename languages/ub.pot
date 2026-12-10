@@ -3971,7 +3971,7 @@ msgid "Liste zurücksetzen"
 msgstr ""
 
 #: inc/modules/utilities/maintenance.php:225
-msgid "LIVE"
+msgid "Online"
 msgstr ""
 
 #: inc/class-pstoolkit-admin.php:2356 inc/modules/admin/bar.php:476
@@ -6066,7 +6066,7 @@ msgid "Von E-Mail"
 msgstr ""
 
 #: etc/config.php:434
-msgid "Von Header"
+msgid "E-Mail-Absender"
 msgstr ""
 
 #: inc/modules/emails/smtp.php:377

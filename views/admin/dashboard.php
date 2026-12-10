@@ -1,10 +1,4 @@
 <?php
-$link = add_query_arg(
-	array(
-		'page'   => 'branding',
-		'pstoolkit' => 'manage-all-modules',
-	)
-);
 $args = array(
 	'title'                          => __( 'Übersicht', 'ub' ),
 	'documentation_chapter'          => 'dashboard',

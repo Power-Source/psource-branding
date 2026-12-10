@@ -1,6 +1,6 @@
 <?php
 $args = array(
-	'title'                          => __( 'Dashboard', 'ub' ),
+	'title'                          => __( 'Übersicht', 'ub' ),
 	'show_manage_all_modules_button' => $show_manage_all_modules_button,
 	'documentation_chapter'          => $this->get_current_group_documentation_chapter(),
 	'helps'                          => $helps,

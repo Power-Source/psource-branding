@@ -56,6 +56,57 @@ test('actual PHP gettext calls are covered, with valid contexts and plural forms
     }
 });
 
+test('dashboard widget visibility description is rendered as translated text', () => {
+    const template = path.join(__dirname, '../views/admin/modules/dashboard-widgets/tmpl/panes/visibility.php');
+    const output = execFileSync('php', [
+        '-r',
+        `function esc_attr($value) { return htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); }
+        function esc_html_e($message, $domain) { echo htmlspecialchars($message, ENT_QUOTES, 'UTF-8'); }
+        class DashboardWidgetTemplateHarness {
+            public $dialog_id = 'dashboard-widget';
+            public $is_network = false;
+            public function render() {
+                ob_start();
+                $dialog_id = $this->dialog_id;
+                include $GLOBALS['template'];
+                return ob_get_clean();
+            }
+        }
+        $GLOBALS['template'] = $argv[1];
+        echo (new DashboardWidgetTemplateHarness())->render();`,
+        template
+    ], { encoding: 'utf8' });
+
+    assert.match(output, /Wähle aus ob dieses Text-Widget im Webseiten-Dashboard angezeigt werden soll oder nicht\./);
+    assert.doesNotMatch(output, /<php\b/);
+});
+
+test('module management dialog trigger is available only when allowed', () => {
+    const template = path.join(__dirname, '../views/admin/common/header.php');
+    const output = execFileSync('php', [
+        '-r',
+        `function esc_html($value) { return htmlspecialchars($value, ENT_QUOTES, 'UTF-8'); }
+        function esc_html_e($message, $domain) { echo htmlspecialchars($message, ENT_QUOTES, 'UTF-8'); }
+        function render_header($show) {
+            $title = 'Übersicht';
+            $documentation_chapter = '';
+            $helps = array();
+            $show_manage_all_modules_button = $show;
+            ob_start();
+            include $GLOBALS['template'];
+            return ob_get_clean();
+        }
+        $GLOBALS['template'] = $argv[1];
+        echo json_encode(array(render_header(true), render_header(false)), JSON_UNESCAPED_UNICODE);`,
+        template
+    ], { encoding: 'utf8' });
+    const [enabled, disabled] = JSON.parse(output);
+
+    assert.match(enabled, /data-modal-open="pstoolkit-manage-all-modules"/);
+    assert.match(enabled, /Alle Module verwalten/);
+    assert.doesNotMatch(disabled, /pstoolkit-manage-all-modules/);
+});
+
 test('language registration precedes rebuilding cached module labels and default messages', () => {
     const source = fs.readFileSync(path.join(__dirname, '../inc/class-pstoolkit-admin.php'), 'utf8');
     assert.match(source, /add_action\(\s*'init',\s*array\(\s*\$this,\s*'initialize_translated_messages'\s*\),\s*1\s*\)/);
@@ -156,6 +207,8 @@ test('compiled MO catalog matches the editable English PO catalog', () => {
 });
 
 test('English UI terms have the correct meaning and capitalization', () => {
+    assert.equal(po.get('Online').msgstr, 'Live');
+    assert.equal(po.get('E-Mail-Absender').msgstr, 'Email sender');
     const expected = {
         Absender: 'Sender',
         Einstellungen: 'Settings',

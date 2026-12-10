@@ -1080,7 +1080,7 @@ if ( ! class_exists( 'PSToolkit_Admin' ) ) {
 				$template = 'admin/dashboard/welcome';
 				$this->render( $template, $args );
 			}
-			//$this->footer();
+			$this->footer();
 			echo '</main>';
 		}
 
@@ -1203,7 +1203,7 @@ if ( ! class_exists( 'PSToolkit_Admin' ) ) {
 				$this->group_tabs( 'content' );
 				echo '</div>'; // sui-row-with-sidenav
 			}
-			//$this->footer();
+			$this->footer();
 			echo '</main>';
 		}
 

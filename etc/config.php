@@ -431,7 +431,7 @@ function pstoolkit_get_modules_list( $mode = 'full' ) {
 		),
 		'emails/headers.php'                    => array(
 			'module'         => 'emails-header',
-			'name'           => __( 'Von Header', 'ub' ),
+			'name'           => __( 'E-Mail-Absender', 'ub' ),
 			'description'    => __( 'Lege einen Standard-Absendernamen und eine Absender-E-Mail für Deine ausgehenden ClassicPress-E-Mails fest.', 'ub' ),
 			'public'         => true,
 			'group'          => 'emails',

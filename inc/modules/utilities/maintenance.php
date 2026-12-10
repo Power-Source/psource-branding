@@ -222,7 +222,7 @@ if ( ! class_exists( 'PSToolkit_Maintenance_Maintenance' ) ) {
 							'type'        => 'sui-tab',
 							'label'       => __( 'Status', 'ub' ),
 							'options'     => array(
-								'off'         => __( 'LIVE', 'ub' ),
+								'off'         => __( 'Online', 'ub' ),
 								'coming-soon' => __( 'DEMNÄCHST', 'ub' ),
 								'maintenance' => __( 'WARTUNG', 'ub' ),
 							),

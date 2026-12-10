@@ -100,6 +100,9 @@
   padding-top: 200px;
   background-position-y: 45px;
 }
+.pstoolkit-admin-page #pstoolkit-manage-all-modules .sui-box-header {
+  background-image: url(../../assets/images/pstoolkit/happy1@2x.png);
+}
 .pstoolkit-admin-page #pstoolkit-manage-all-modules .sui-box-header .sui-header-title,
 .pstoolkit-admin-page .pstoolkit-welcome-step2 #pstoolkit-welcome .sui-box-header .sui-header-title {
   text-align: center;
