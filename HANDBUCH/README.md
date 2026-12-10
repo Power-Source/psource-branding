@@ -1,10 +1,12 @@
-# PSOURCE Toolkit – Handbuch
+# PSOURCE Toolkit – Kurzüberblick
+
+> Dies ist die kompakte Produkt- und Modulübersicht. Das ausführliche Benutzerhandbuch mit Schritt-für-Schritt-Anleitungen findest Du in [HANDBUCH.md](./HANDBUCH.md).
 
 Das PSOURCE Toolkit bündelt Branding- und Verwaltungsfunktionen für ClassicPress-Websites und Netzwerke. Die verfügbaren Menüpunkte und Module richten sich nach dem aktuellen Website-Kontext und den vergebenen Berechtigungen.
 
 ## Einstieg und Zuständigkeiten
 
-Öffne im Verwaltungsbereich **CP Toolkit → Übersicht**. In der Netzwerkverwaltung erreichst Du die netzwerkweiten Einstellungen; auf einer einzelnen Website siehst Du nur die Module, die für diese Website freigegeben sind. Netzwerkadministratoren verwalten die Freigaben unter **CP Toolkit → Dienstprogramme → Berechtigungen**.
+Öffne im Verwaltungsbereich **CP Toolkit → Übersicht**. In der Netzwerkverwaltung erreichst Du die netzwerkweiten Einstellungen; auf einer einzelnen Website siehst Du nur die Module, die für diese Website freigegeben sind. Netzwerkadministratoren verwalten die Freigaben unter **CP Toolkit → Einstellungen → Berechtigungen**.
 
 Auf der Übersicht findest Du:
 
@@ -71,6 +73,11 @@ Die Dienstprogramme bündeln Werkzeuge wie Bilder, Textersetzung und Kommentarst
 Prüfe vor dem Aktivieren eines Wartungs- oder Vorschauzustands die Ziel-Websites. Tracking-Codes wirken auf die Website und sollten nur mit den vorgesehenen Codes und Berechtigungen hinterlegt werden.
 
 ![Dienstprogramme mit Webseiten-Modus und Tracking-Codes](./bilder/03-dienstprogramme.png)
+
+## Weitere Dokumentation
+
+- [Entwicklerdokumentation](./ENTWICKLUNG.md)
+- [Development guide (English)](./DEVELOPMENT.md)
 
 ## Netzwerkübersicht und aktueller Prüfstand
 

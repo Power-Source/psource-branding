@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="./screenshot.png" alt="PSOURCE Toolkit" width="160">
+<img src="./assets/images/happy1@2x.png" alt="Nerdy Mac Nerd, das PSOURCE-Toolkit-Maskottchen" width="112">
 
 # PSOURCE Toolkit
 
 **Deine Marke. Dein Dashboard. Dein ClassicPress.**
 
 White-Label- und Branding-Toolkit für Anmeldeseiten, Administration, E-Mails und Multisite-Netzwerke.
+
+<a href="./HANDBUCH/HANDBUCH.md">Zum ausführlichen Benutzerhandbuch</a>
 
 </div>
 
@@ -15,7 +17,7 @@ White-Label- und Branding-Toolkit für Anmeldeseiten, Administration, E-Mails un
 [![Version](https://img.shields.io/badge/Version-1.0.6-2271b1?style=flat-square)](readme.txt)
 ![PHP](https://img.shields.io/badge/PHP-8.0%2B-777bb4?style=flat-square&logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-bis%207.1.0-21759b?style=flat-square&logo=wordpress&logoColor=white)
-![ClassicPress](https://img.shields.io/badge/ClassicPress-2.7.4-03768e?style=flat-square)
+![ClassicPress](https://img.shields.io/badge/ClassicPress-2.7.0-03768e?style=flat-square)
 [![Lizenz](https://img.shields.io/badge/Lizenz-GPL--2.0--or--later-2ea44f?style=flat-square)](https://www.gnu.org/licenses/gpl-2.0.html)
 
 ---
@@ -27,6 +29,33 @@ Vom ersten Login bis zur System-E-Mail: PSOURCE Toolkit hilft Dir, eine konsiste
 Das Plugin richtet sich an Webseitenbetreiber, Agenturen und Multisite-Administratoren, die ihren Nutzern eine individuell gestaltete Verwaltungsoberfläche anbieten möchten.
 
 > Im Dashboard findest Du das Plugin unter **CP Toolkit**. Im Quellcode begegnen Dir außerdem die Bezeichnungen `PSToolkit` und `psource-branding`.
+
+## Einblicke in das Toolkit
+
+Die Screenshots zeigen die wichtigsten Bereiche der Administration. Wähle ein Bild aus, um den Ausschnitt in voller Größe zu öffnen.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/images/showcase/overview.jpg"><img src="./assets/images/showcase/overview.jpg" alt="Dashboard-Übersicht mit häufig genutzten Modulen" width="440"></a>
+<p><strong>Alles im Blick</strong><br><sub>Häufig genutzte Module und schneller Zugriff auf Einstellungen.</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="./assets/images/showcase/site-mode.jpg"><img src="./assets/images/showcase/site-mode.jpg" alt="Einstellungen für den Webseiten-Modus" width="440"></a>
+<p><strong>Statusseiten gestalten</strong><br><sub>Online-, Demnächst- und Wartungsmodus zentral konfigurieren.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/images/showcase/network.jpg"><img src="./assets/images/showcase/network.jpg" alt="Netzwerkweite Modulübersicht" width="440"></a>
+<p><strong>Multisite verwalten</strong><br><sub>Module und Einstellungen im Netzwerk strukturiert überblicken.</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="./assets/images/showcase/module-manager.jpg"><img src="./assets/images/showcase/module-manager.jpg" alt="Dialog zur gebündelten Verwaltung von Modulen" width="440"></a>
+<p><strong>Module gesammelt verwalten</strong><br><sub>Mehrere Funktionen in einem Schritt aktivieren oder deaktivieren.</sub></p>
+</td>
+</tr>
+</table>
 
 ## Funktionen
 
@@ -42,6 +71,8 @@ Das Toolkit bündelt mehr als 30 Module. Welche Optionen verfügbar sind, hängt
 | **Wartung & Werkzeuge** | Wartungs- und Coming-soon-Modus, Textersetzung, Kommentarsteuerung und Tracking-Codes verwalten. |
 | **Multisite & Einstellungen** | Netzwerkvorgaben und Überschreibungsrechte steuern sowie Konfigurationen importieren und exportieren. |
 
+> **Bedienungsanleitung:** Das [ausführliche PSOURCE Toolkit Benutzerhandbuch](./HANDBUCH/HANDBUCH.md) beschreibt die Einrichtung, alle Module, Multisite-Rechte und typische Arbeitsabläufe Schritt für Schritt.
+
 Die vollständige Moduldefinition findest Du in [`etc/config.php`](./etc/config.php).
 
 ## Voraussetzungen
@@ -50,7 +81,7 @@ Die vollständige Moduldefinition findest Du in [`etc/config.php`](./etc/config.
 - Eine **ClassicPress- oder WordPress-Installation**
 - Administrative Berechtigungen; für netzwerkweite Einstellungen entsprechende Multisite-Rechte
 
-Die Plugin-Metadaten nennen WordPress **4.6** als Mindestversion und **6.8.1** als zuletzt getestete Version. Diese Angaben sind keine Bestätigung, dass jede Kombination aus CMS-, PHP- und Drittanbieter-Version getestet wurde. Prüfe Updates zunächst in einer Staging-Umgebung.
+Die Plugin-Metadaten nennen WordPress **4.6** als Mindestversion und **7.1** als zuletzt getestete Version. Diese Angaben sind keine Bestätigung, dass jede Kombination aus CMS-, PHP- und Drittanbieter-Version getestet wurde. Prüfe Updates zunächst in einer Staging-Umgebung.
 
 **Node.js und npm sind nur für Entwicklung und Tests erforderlich**, nicht für den normalen Plugin-Betrieb.
 
@@ -66,6 +97,8 @@ Die Plugin-Metadaten nennen WordPress **4.6** als Mindestversion und **6.8.1** a
 3. Aktiviere das Plugin bei Bedarf netzwerkweit für Deine Multisite-Installation.
 4. Öffne **CP Toolkit** und richte die gewünschten Module ein.
 
+Mit dem [PSOURCE Manager](https://github.com/Power-Source/ps-update-manager) kannst Du Plugins des PSOURCE-Ökosystems zentral installieren, verwalten und aktualisieren.
+
 Die für den Betrieb eingebundenen JavaScript-Bibliotheken liegen im Repository. Auf dem Webserver ist dafür kein `npm install` notwendig.
 
 ### Dein erster Branding-Durchlauf
@@ -79,109 +112,9 @@ Die für den Betrieb eingebundenen JavaScript-Bibliotheken liegen im Repository.
 
 > **Multisite-Tipp:** Lege zuerst die Netzwerkvorgaben fest und entscheide anschließend, welche Einstellungen auf Unterseiten überschrieben werden dürfen.
 
-## Entwicklung
+## Entwicklerdokumentation
 
-### Lokal starten
-
-Klone das Repository in das Plugin-Verzeichnis Deiner lokalen Installation:
-
-```bash
-git clone https://github.com/Power-Source/psource-branding.git
-cd psource-branding
-npm ci
-npm test
-```
-
-Für die JavaScript-Regressionstests wird **Node.js 18+** benötigt. Verwende für die Entwicklung vorzugsweise eine aktuelle LTS-Version, die auch die Anforderungen der installierten Build-Abhängigkeiten erfüllt.
-
-### Tests
-
-```bash
-npm test
-```
-
-Die Tests verwenden den integrierten Node.js-Test-Runner sowie jsdom und jQuery für DOM-Tests. Abgedeckt werden unter anderem:
-
-- ACE-Tokenizer und problematische Regex-Eingaben
-- Sichere Darstellung von Select-Labels und Icon-Namen
-- Hinzufügen, Aktualisieren und Entfernen von Multistrings-Tags
-- HTTP(S)- und Fragment-Weiterleitungen
-- Bereinigte HTML-Benachrichtigungen
-- Textausgabe von Admin-Bar-Untermenütiteln
-
-Die Tests ersetzen keinen vollständigen Funktionstest innerhalb von ClassicPress oder WordPress.
-
-### Shared UI synchronisieren
-
-```bash
-npm run sync:shared-ui
-```
-
-Das Skript bezieht Shared UI standardmäßig aus [`Power-Source/ps-shared-ui`](https://github.com/Power-Source/ps-shared-ui), Branch `main`. Ist die Git-Quelle nicht erreichbar, versucht es einen lokalen Fallback.
-
-| Umgebungsvariable | Zweck | Standard |
-| --- | --- | --- |
-| `PS_SHARED_UI_GIT_URL` | Git-Quelle | `https://github.com/Power-Source/ps-shared-ui.git` |
-| `PS_SHARED_UI_REF` | Branch oder Tag für den Clone | `main` |
-| `PS_SHARED_UI_LOCAL_PATH` | Lokale Quelle bei fehlgeschlagenem Clone | `../ps-shared-ui` |
-
-> **Wichtig:** Die Synchronisierung überschreibt unter anderem [`assets/js/shared-ui.js`](./assets/js/shared-ui.js). Lokale Sicherheitskorrekturen müssen auch in der Shared-UI-Quelle vorhanden sein. Prüfe anschließend den Diff, führe die Tests aus und aktualisiere das minifizierte Bundle.
-
-### Build und JavaScript-Bundles
-
-```bash
-npm run build
-```
-
-Dieser Befehl synchronisiert **zuerst Shared UI** und startet anschließend Gulp. Der vorhandene [`gulpfile.js`](./gulpfile.js) erzeugt Ausgaben unter `dist/`; er ersetzt nicht automatisch die separat eingebundenen minifizierten Dateien unter `assets/js/`.
-
-Für die Styles erwartet Gulp `assets/scss/**/*.scss` und das Node-Paket `sass`. Letzteres ist derzeit nicht direkt im Projekt deklariert. Der Build ist deshalb nicht mit einem erfolgreich ausgeführten Regressionstest gleichzusetzen.
-
-Wenn Du gezielt das eingebundene Shared-UI-Bundle nach einer Änderung aktualisieren möchtest:
-
-```bash
-node <<'NODE'
-const fs = require('node:fs');
-const uglify = require('uglify-js');
-const source = fs.readFileSync('assets/js/shared-ui.js', 'utf8');
-const result = uglify.minify(source);
-if (result.error) throw result.error;
-fs.writeFileSync('assets/js/shared-ui.min.js', result.code + '\n');
-NODE
-
-npm test
-```
-
-`uglify-js` wird über die vorhandene `gulp-uglify`-Abhängigkeit installiert.
-
-### DOMPurify aktualisieren
-
-HTML-Benachrichtigungen werden mit **DOMPurify** bereinigt. Die Bibliothek wird lokal und vor Shared UI geladen; dafür ist kein CDN-Aufruf erforderlich.
-
-Bei einem Bibliotheksupdate:
-
-1. Die `dompurify`-Abhängigkeit und den Lockfile aktualisieren.
-2. Folgende Dateien aus dem installierten Paket nach [`external/dompurify/`](./external/dompurify/) übernehmen:
-   - `dist/purify.min.js`
-   - `dist/purify.min.js.map`
-   - `LICENSE`
-3. `npm test` ausführen und die Notice-Darstellung in der Administration prüfen.
-
-### Projektstruktur
-
-```text
-psource-branding/
-├── assets/              # Styles, Skripte, Bilder und Schriften
-├── etc/                 # Konfiguration und Modulregistrierung
-├── external/            # Lokal eingebundene Bibliotheken
-├── inc/                 # Plugin-Klassen und Module
-├── languages/           # Übersetzungsdateien
-├── scripts/             # Hilfsskripte, unter anderem Shared-UI-Sync
-├── tests/               # JavaScript- und DOM-Regressionstests
-├── views/               # Templates für Administration und Frontend
-├── psource-branding.php # Plugin-Einstiegspunkt und Versionsangabe
-└── readme.txt           # Plugin-Metadaten und vollständiger Changelog
-```
+Hinweise zu Entwicklungsumgebung, Tests, Builds und eingebundenen Bibliotheken findest Du in der [Entwicklerdokumentation](./HANDBUCH/ENTWICKLUNG.md).
 
 ## Support und Mitmachen
 
@@ -192,7 +125,9 @@ psource-branding/
 
 Für einen hilfreichen Fehlerbericht nenne Deine Plugin-, CMS- und PHP-Version, die betroffenen Module, gegebenenfalls den Multisite-Kontext und nachvollziehbare Schritte zur Reproduktion. Entferne Zugangsdaten und personenbezogene Informationen aus Logs und Screenshots.
 
-Bei Code-Beiträgen: halte Änderungen fokussiert, ergänze passende Tests und aktualisiere betroffene Dokumentation sowie ausgelieferte Bundles.
+## PSOURCE unterstützen
+
+Du möchtest die Weiterentwicklung und Pflege der PSOURCE-Plugins unterstützen? Auf der [PSOURCE-Unterstützungsseite](https://psource.eimen.net/spendenaktionen/psource-unterstuetzen/) findest Du die Möglichkeiten.
 
 ## Lizenz
 

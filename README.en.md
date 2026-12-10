@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="./screenshot.png" alt="PSOURCE Toolkit" width="160">
+<img src="./assets/images/happy1@2x.png" alt="Nerdy Mac Nerd, the PSOURCE Toolkit mascot" width="112">
 
 # PSOURCE Toolkit
 
 **Your brand. Your dashboard. Your ClassicPress.**
 
 A white-label and branding toolkit for login pages, administration, emails, and multisite networks.
+
+<a href="./HANDBUCH/HANDBUCH.md">Read the detailed user manual (German)</a>
 
 </div>
 
@@ -15,7 +17,7 @@ A white-label and branding toolkit for login pages, administration, emails, and 
 [![Version](https://img.shields.io/badge/Version-1.0.6-2271b1?style=flat-square)](readme.txt)
 ![PHP](https://img.shields.io/badge/PHP-8.0%2B-777bb4?style=flat-square&logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-up%20to%207.1.0-21759b?style=flat-square&logo=wordpress&logoColor=white)
-![ClassicPress](https://img.shields.io/badge/ClassicPress-2.7.4-03768e?style=flat-square)
+![ClassicPress](https://img.shields.io/badge/ClassicPress-2.7.0-03768e?style=flat-square)
 [![License](https://img.shields.io/badge/License-GPL--2.0--or--later-2ea44f?style=flat-square)](https://www.gnu.org/licenses/gpl-2.0.html)
 
 ---
@@ -27,6 +29,33 @@ From the first login to system emails, PSOURCE Toolkit helps you create a consis
 The plugin is designed for website owners, agencies, and multisite administrators who want to offer their users a tailored administration interface.
 
 > In the dashboard, you will find the plugin under **CP Toolkit**. In the source code, you will also encounter the names `PSToolkit` and `psource-branding`.
+
+## A look inside the toolkit
+
+These screenshots highlight the main administration areas. The interface shown is in German. Select an image to open the full-size view.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/images/showcase/overview.jpg"><img src="./assets/images/showcase/overview.jpg" alt="Dashboard overview with frequently used modules" width="440"></a>
+<p><strong>Everything at a glance</strong><br><sub>Frequently used modules and quick access to settings.</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="./assets/images/showcase/site-mode.jpg"><img src="./assets/images/showcase/site-mode.jpg" alt="Website mode settings" width="440"></a>
+<p><strong>Design status pages</strong><br><sub>Configure online, coming-soon, and maintenance modes in one place.</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="./assets/images/showcase/network.jpg"><img src="./assets/images/showcase/network.jpg" alt="Network-wide module overview" width="440"></a>
+<p><strong>Manage multisite</strong><br><sub>Review modules and settings across the network.</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="./assets/images/showcase/module-manager.jpg"><img src="./assets/images/showcase/module-manager.jpg" alt="Dialog for managing modules in bulk" width="440"></a>
+<p><strong>Manage modules in bulk</strong><br><sub>Activate or deactivate multiple features in one step.</sub></p>
+</td>
+</tr>
+</table>
 
 ## Features
 
@@ -50,7 +79,7 @@ The complete module definitions are available in [`etc/config.php`](./etc/config
 - A **ClassicPress or WordPress installation**
 - Administrative permissions; appropriate multisite permissions for network-wide settings
 
-The plugin metadata lists WordPress **4.6** as the minimum version and **6.8.1** as the last tested version. These details do not confirm that every combination of CMS, PHP, and third-party software versions has been tested. Try updates in a staging environment first.
+The plugin metadata lists WordPress **4.6** as the minimum version and **7.1** as the last tested version. These details do not confirm that every combination of CMS, PHP, and third-party software versions has been tested. Try updates in a staging environment first.
 
 **Node.js and npm are only required for development and testing**, not for running the plugin.
 
@@ -79,109 +108,9 @@ The JavaScript libraries used at runtime are included in the repository. You do 
 
 > **Multisite tip:** Set your network defaults first, then decide which settings individual sites may override.
 
-## Development
+## Development documentation
 
-### Getting started locally
-
-Clone the repository into the plugins directory of your local installation:
-
-```bash
-git clone https://github.com/Power-Source/psource-branding.git
-cd psource-branding
-npm ci
-npm test
-```
-
-The JavaScript regression tests require **Node.js 18+**. For development, prefer a current LTS release that also meets the requirements of the installed build dependencies.
-
-### Tests
-
-```bash
-npm test
-```
-
-The tests use the built-in Node.js test runner, plus jsdom and jQuery for DOM testing. Coverage includes:
-
-- The ACE tokenizer and problematic regular expression inputs
-- Safe rendering of select labels and icon names
-- Adding, updating, and removing multistrings tags
-- HTTP(S) and fragment navigation
-- Sanitized HTML notices
-- Text rendering of admin bar submenu titles
-
-These tests do not replace full functional testing within ClassicPress or WordPress.
-
-### Synchronizing Shared UI
-
-```bash
-npm run sync:shared-ui
-```
-
-By default, the script fetches Shared UI from the `main` branch of [`Power-Source/ps-shared-ui`](https://github.com/Power-Source/ps-shared-ui). If the Git source is unavailable, it tries a local fallback.
-
-| Environment variable | Purpose | Default |
-| --- | --- | --- |
-| `PS_SHARED_UI_GIT_URL` | Git source | `https://github.com/Power-Source/ps-shared-ui.git` |
-| `PS_SHARED_UI_REF` | Branch or tag to clone | `main` |
-| `PS_SHARED_UI_LOCAL_PATH` | Local source if cloning fails | `../ps-shared-ui` |
-
-> **Important:** Synchronization overwrites files including [`assets/js/shared-ui.js`](./assets/js/shared-ui.js). Local security fixes must also be present in the Shared UI source. Review the diff afterward, run the tests, and update the minified bundle.
-
-### Build and JavaScript bundles
-
-```bash
-npm run build
-```
-
-This command **synchronizes Shared UI first**, then runs Gulp. The existing [`gulpfile.js`](./gulpfile.js) writes output to `dist/`; it does not automatically replace the separately loaded minified files under `assets/js/`.
-
-For styles, Gulp expects `assets/scss/**/*.scss` and the `sass` Node package. The latter is currently not declared directly in the project. A successful regression test run therefore does not imply that the build will succeed.
-
-To specifically update the loaded Shared UI bundle after a change:
-
-```bash
-node <<'NODE'
-const fs = require('node:fs');
-const uglify = require('uglify-js');
-const source = fs.readFileSync('assets/js/shared-ui.js', 'utf8');
-const result = uglify.minify(source);
-if (result.error) throw result.error;
-fs.writeFileSync('assets/js/shared-ui.min.js', result.code + '\n');
-NODE
-
-npm test
-```
-
-`uglify-js` is installed through the existing `gulp-uglify` dependency.
-
-### Updating DOMPurify
-
-HTML notices are sanitized with **DOMPurify**. The library is loaded locally before Shared UI; no CDN request is required.
-
-When updating the library:
-
-1. Update the `dompurify` dependency and the lockfile.
-2. Copy the following files from the installed package into [`external/dompurify/`](./external/dompurify/):
-   - `dist/purify.min.js`
-   - `dist/purify.min.js.map`
-   - `LICENSE`
-3. Run `npm test` and check how notices render in the administration interface.
-
-### Project structure
-
-```text
-psource-branding/
-├── assets/              # Styles, scripts, images, and fonts
-├── etc/                 # Configuration and module registration
-├── external/            # Locally bundled libraries
-├── inc/                 # Plugin classes and modules
-├── languages/           # Translation files
-├── scripts/             # Helper scripts, including Shared UI sync
-├── tests/               # JavaScript and DOM regression tests
-├── views/               # Administration and frontend templates
-├── psource-branding.php # Plugin entry point and version declaration
-└── readme.txt           # Plugin metadata and full changelog
-```
+Contributor setup, tests, builds, and bundled-library maintenance are covered in the [development guide](./HANDBUCH/DEVELOPMENT.md).
 
 ## Support and contributing
 
@@ -191,8 +120,6 @@ psource-branding/
 - **Plugin documentation:** [PSOURCE Toolkit](https://psource.eimen.net/wiki/psource-toolkit-dokumentation/)
 
 For a useful bug report, include your plugin, CMS, and PHP versions, the affected modules, any relevant multisite context, and reproducible steps. Remove credentials and personal information from logs and screenshots.
-
-When contributing code, keep changes focused, add appropriate tests, and update the affected documentation and distributed bundles.
 
 ## License
 

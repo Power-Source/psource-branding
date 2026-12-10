@@ -24,6 +24,10 @@ In Deinem persönlichen Blog ist dies kein großes Problem, aber für ein kleine
 
 Mehr als 30 Module im CP Toolkit enthalten!
 
+Mit dem [PSOURCE Manager](https://github.com/Power-Source/ps-update-manager) kannst Du Plugins des PSOURCE-Ökosystems zentral installieren, verwalten und aktualisieren.
+
+Du möchtest PSOURCE unterstützen? Auf der [PSOURCE-Unterstützungsseite](https://psource.eimen.net/spendenaktionen/psource-unterstuetzen/) findest Du die Möglichkeiten.
+
 
 == Entwicklung ==
 
@@ -34,6 +38,15 @@ Hinweis: npm run sync:shared-ui und npm run build ersetzen assets/js/shared-ui.j
 
 
 == Changelog ==
+
+= 1.0.7 =
+* Fix: Modulverwaltung aus der Übersicht aufrufbar; Sammelverwaltungs-Schaltfläche wird nur bei verfügbarer Berechtigung angezeigt.
+* Fix: Sichtbarkeitstext des Dashboard-Widget-Moduls wird korrekt gerendert; Unterseiten-Überschrift auf „Übersicht“ vereinheitlicht.
+* Fix: Plugin-Fußzeile in der Toolkit-Übersicht und den Moduleinstellungen wieder korrekt ausgegeben.
+* UI: Dialog „Alle Module verwalten“ mit dem PSOURCE-Tablet-Maskottchen ergänzt.
+* Übersetzung: „LIVE“ durch „Online“ und „Von Header“ durch „E-Mail-Absender“ ersetzt; englische Übersetzungen und Kataloge aktualisiert.
+* Tests: Regressionstests für Dashboard-Widget-Sichtbarkeit, den Dialog zur Modulverwaltung und UI-Übersetzungen ergänzt.
+* Dokumentation: Deutsches Benutzerhandbuch mit Screenshots und README-Showcase erweitert; Hinweise auf PSOURCE Manager und Unterstützung ergänzt.
 
 = 1.0.6 =
 * Fix: Sprachdateien werden vor dem erneuten Aufbau zwischengespeicherter Modulnamen geladen; Standardmeldungen werden erst danach uebersetzt.
