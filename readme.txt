@@ -5,7 +5,7 @@ Tags: classicpress-plugin, classicpress, white label classicpress, custom login 
 Requires at least: 4.6
 Tested up to: 7.1
 ClassiPress: 2.7.0
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 Requires PHP: 8.0.0
 License: GPL v2 - http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -35,7 +35,7 @@ Hinweis: npm run sync:shared-ui und npm run build ersetzen assets/js/shared-ui.j
 
 == Changelog ==
 
-= Unreleased =
+= 1.0.6 =
 * Fix: Sprachdateien werden vor dem erneuten Aufbau zwischengespeicherter Modulnamen geladen; Standardmeldungen werden erst danach uebersetzt.
 * Fix: Fehlende gettext-Aufrufe in AJAX-Meldungen sowie feste Texte in Shared UI, Medienauswahl, E-Mail-Vorlagen und Admin-Bar-Untermenues lokalisiert.
 * Fix: Deutsche Oberflaechentexte vervollstaendigt und englische Uebersetzungen inhaltlich sowie bei der Gross-/Kleinschreibung korrigiert.

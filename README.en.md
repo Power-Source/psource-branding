@@ -183,14 +183,6 @@ psource-branding/
 └── readme.txt           # Plugin metadata and full changelog
 ```
 
-## Release notes
-
-The current plugin version is **1.0.5**. Improvements include email template rendering, editor synchronization, and saving settings.
-
-The development changes listed under **Unreleased** include additional DOM and regular expression security fixes, along with regression tests. These changes are not automatically included in an already published package.
-
-See the [changelog](./readme.txt) for the full history.
-
 ## Support and contributing
 
 - **Report a bug:** [GitHub Issues](https://github.com/Power-Source/psource-branding/issues)
