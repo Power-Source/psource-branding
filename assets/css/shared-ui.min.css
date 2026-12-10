@@ -437,42 +437,7 @@
     margin: 30px 0
 }
 
-.sui-2-9-6 #ui-datepicker-div.sui-calendar .ui-datepicker-header .ui-corner-all.ui-datepicker-next:before,
-.sui-2-9-6 #ui-datepicker-div.sui-calendar .ui-datepicker-header .ui-corner-all.ui-datepicker-prev:before,
-.sui-2-9-6 .daterangepicker .drp-calendar .table-condensed thead tr th.next span:before,
-.sui-2-9-6 .daterangepicker .drp-calendar .table-condensed thead tr th.prev span:before,
-.sui-2-9-6 .sui-select-dropdown .select2-search--dropdown:after,
-.sui-2-9-6 .sui-variables-dropdown .select2-search--dropdown:after,
-.sui-2-9-6 .sui-wrap .pstoolkit-custom-admin-menu-dialog .pstoolkit-admin-menu-loading .pstoolkit-custom-admin-menu-builder-fields:before,
-.sui-2-9-6 .sui-wrap .sui-box-body .sui-upsell-row .sui-upsell-notice p:first-of-type:before,
-.sui-2-9-6 .sui-wrap .sui-box-selector input:checked+span:before,
-.sui-2-9-6 .sui-wrap .sui-checkbox input+span:before,
-.sui-2-9-6 .sui-wrap .sui-insert-variables .select-container .select-list-container .list-value:before,
-.sui-2-9-6 .sui-wrap .sui-insert-variables .sui-variables+.select2 .select2-selection--single .select2-selection__arrow:before,
-.sui-2-9-6 .sui-wrap .sui-listing li:before,
-.sui-2-9-6 .sui-wrap .sui-pagination-active-filters .sui-active-filter .sui-active-filter-remove:before,
-.sui-2-9-6 .sui-wrap .sui-recipient .sui-recipient-name:before,
-.sui-2-9-6 .sui-wrap .sui-reviews__stars:before,
-.sui-2-9-6 .sui-wrap .sui-tree-fancy[data-tree=directory] ul.ui-fancytree li[role=treeitem]>span.fancytree-node>span.fancytree-icon:before,
-.sui-2-9-6 .sui-wrap .sui-tree-fancy ul.ui-fancytree li[role=treeitem]>span.fancytree-node>span.fancytree-checkbox:before,
-.sui-2-9-6 .sui-wrap .sui-tree-fancy ul.ui-fancytree li[role=treeitem]>span.fancytree-node>span.fancytree-expander:before,
-.sui-2-9-6 .sui-wrap .sui-tree div[role=contentinfo] span[role=form] button:before,
-.sui-2-9-6 .sui-wrap .sui-tree div[role=contentinfo] span[role=form] span[role=button]:before,
-.sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem]>.sui-tree-node>.sui-node-checkbox[role=checkbox]:before,
-.sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem]>.sui-tree-node>label.sui-node-checkbox span[aria-hidden]:before,
-.sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem]>.sui-tree-node>span[aria-hidden]:before,
-.sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem] button[data-button] span[aria-hidden]:before,
-.sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem] span[role=button]:before,
-.sui-2-9-6 .sui-wrap .sui-tree span[role=contentinfo] button[data-button] span[aria-hidden]:before,
-.sui-2-9-6 .sui-wrap .sui-tree span[role=contentinfo] span[role=button]:before,
-.sui-2-9-6 .sui-wrap .sui-tree span[role=contentinfo] span[role=form] button:before,
-.sui-2-9-6 .sui-wrap .sui-tree span[role=contentinfo] span[role=form] span[role=button]:before,
-.sui-2-9-6 .sui-wrap .sui-upload .sui-upload-file:before,
-.sui-2-9-6 .sui-wrap .sui-upload .sui-upload-image .sui-image-preview:before,
-.sui-2-9-6 .sui-wrap [class*=sui-icon-]:after,
-.sui-2-9-6 .sui-wrap [class*=sui-icon-]:before,
-.sui-2-9-6 .sui-wrap select.sui-search+.select2 .select2-selection--multiple:before,
-.sui-2-9-6 select.sui-select+.select2-container .select2-selection--single .select2-selection__arrow:before {
+.sui-2-9-6 #ui-datepicker-div.sui-calendar .ui-datepicker-header .ui-corner-all.ui-datepicker-next:before, .sui-2-9-6 #ui-datepicker-div.sui-calendar .ui-datepicker-header .ui-corner-all.ui-datepicker-prev:before, .sui-2-9-6 .daterangepicker .drp-calendar .table-condensed thead tr th.next span:before, .sui-2-9-6 .daterangepicker .drp-calendar .table-condensed thead tr th.prev span:before, .sui-2-9-6 .sui-select-dropdown .select2-search--dropdown:after, .sui-2-9-6 .sui-variables-dropdown .select2-search--dropdown:after, .sui-2-9-6 .sui-wrap .pstoolkit-custom-admin-menu-dialog .pstoolkit-admin-menu-loading .pstoolkit-custom-admin-menu-builder-fields:before, .sui-2-9-6 .sui-wrap .sui-box-selector input:checked+span:before, .sui-2-9-6 .sui-wrap .sui-checkbox input+span:before, .sui-2-9-6 .sui-wrap .sui-insert-variables .select-container .select-list-container .list-value:before, .sui-2-9-6 .sui-wrap .sui-insert-variables .sui-variables+.select2 .select2-selection--single .select2-selection__arrow:before, .sui-2-9-6 .sui-wrap .sui-listing li:before, .sui-2-9-6 .sui-wrap .sui-pagination-active-filters .sui-active-filter .sui-active-filter-remove:before, .sui-2-9-6 .sui-wrap .sui-recipient .sui-recipient-name:before, .sui-2-9-6 .sui-wrap .sui-tree-fancy[data-tree=directory] ul.ui-fancytree li[role=treeitem]>span.fancytree-node>span.fancytree-icon:before, .sui-2-9-6 .sui-wrap .sui-tree-fancy ul.ui-fancytree li[role=treeitem]>span.fancytree-node>span.fancytree-checkbox:before, .sui-2-9-6 .sui-wrap .sui-tree-fancy ul.ui-fancytree li[role=treeitem]>span.fancytree-node>span.fancytree-expander:before, .sui-2-9-6 .sui-wrap .sui-tree div[role=contentinfo] span[role=form] button:before, .sui-2-9-6 .sui-wrap .sui-tree div[role=contentinfo] span[role=form] span[role=button]:before, .sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem]>.sui-tree-node>.sui-node-checkbox[role=checkbox]:before, .sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem]>.sui-tree-node>label.sui-node-checkbox span[aria-hidden]:before, .sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem]>.sui-tree-node>span[aria-hidden]:before, .sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem] button[data-button] span[aria-hidden]:before, .sui-2-9-6 .sui-wrap .sui-tree li[role=treeitem] span[role=button]:before, .sui-2-9-6 .sui-wrap .sui-tree span[role=contentinfo] button[data-button] span[aria-hidden]:before, .sui-2-9-6 .sui-wrap .sui-tree span[role=contentinfo] span[role=button]:before, .sui-2-9-6 .sui-wrap .sui-tree span[role=contentinfo] span[role=form] button:before, .sui-2-9-6 .sui-wrap .sui-tree span[role=contentinfo] span[role=form] span[role=button]:before, .sui-2-9-6 .sui-wrap .sui-upload .sui-upload-file:before, .sui-2-9-6 .sui-wrap .sui-upload .sui-upload-image .sui-image-preview:before, .sui-2-9-6 .sui-wrap [class*=sui-icon-]:after, .sui-2-9-6 .sui-wrap [class*=sui-icon-]:before, .sui-2-9-6 .sui-wrap select.sui-search+.select2 .select2-selection--multiple:before, .sui-2-9-6 select.sui-select+.select2-container .select2-selection--single .select2-selection__arrow:before {
     font-family: psource-plugin-icons!important;
     speak: none;
     font-size: 1em;
@@ -1847,35 +1812,6 @@
 .sui-2-9-6 .sui-wrap button.sui-button.sui-button-white[disabled] {
     background-color: #e6e6e6;
     color: #aaa
-}
-
-.sui-2-9-6 .sui-wrap .sui-button.sui-button-upsell,
-.sui-2-9-6 .sui-wrap a.sui-button.sui-button-upsell,
-.sui-2-9-6 .sui-wrap button.sui-button.sui-button-upsell {
-    width: auto;
-    height: 26px;
-    padding: 4px 14px;
-    border-color: #d1f1ea;
-    border-radius: 14px;
-    background-color: transparent;
-    color: #1abc9c;
-    line-height: 14px;
-    text-transform: none
-}
-
-.sui-2-9-6 .sui-wrap .sui-button.sui-button-upsell:active,
-.sui-2-9-6 .sui-wrap .sui-button.sui-button-upsell:focus,
-.sui-2-9-6 .sui-wrap .sui-button.sui-button-upsell:hover,
-.sui-2-9-6 .sui-wrap a.sui-button.sui-button-upsell:active,
-.sui-2-9-6 .sui-wrap a.sui-button.sui-button-upsell:focus,
-.sui-2-9-6 .sui-wrap a.sui-button.sui-button-upsell:hover,
-.sui-2-9-6 .sui-wrap button.sui-button.sui-button-upsell:active,
-.sui-2-9-6 .sui-wrap button.sui-button.sui-button-upsell:focus,
-.sui-2-9-6 .sui-wrap button.sui-button.sui-button-upsell:hover {
-    opacity: 1;
-    border-color: #1abc9c;
-    background-color: #1abc9c;
-    color: #fff
 }
 
 .sui-2-9-6 .sui-wrap .sui-button.sui-button-dashed,
@@ -3788,57 +3724,6 @@
     vertical-align: text-bottom
 }
 
-.sui-2-9-6 .sui-wrap .sui-box-body .sui-upsell-row {
-    position: relative
-}
-
-.sui-2-9-6 .sui-wrap .sui-box-body .sui-upsell-row .sui-upsell-image {
-    width: 100px;
-    position: absolute;
-    bottom: 0
-}
-
-@media (max-width:782px) {
-    .sui-2-9-6 .sui-wrap .sui-box-body .sui-upsell-row .sui-upsell-image {
-        display: none
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-box-body .sui-upsell-row .sui-upsell-notice p {
-    position: relative;
-    padding: 15px 20px 15px 43px;
-    border-radius: 4px;
-    color: #333;
-    font-size: 13px;
-    line-height: 22px;
-    border-top: 1px solid #e6e6e6;
-    border-right: 1px solid #e6e6e6;
-    border-bottom: 1px solid #e6e6e6;
-    border-left: 2px solid #8d00b1
-}
-
-.sui-2-9-6 .sui-wrap .sui-box-body .sui-upsell-row .sui-upsell-notice p a {
-    color: #333;
-    font-weight: 500
-}
-
-.sui-2-9-6 .sui-wrap .sui-box-body .sui-upsell-row .sui-upsell-notice p:first-of-type:before {
-    content: "I";
-    color: #8d00b1;
-    margin-left: -23px;
-    margin-right: 10px
-}
-
-@media (min-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-box-body .sui-upsell-row .sui-upsell-notice {
-        padding-left: 130px
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items {
-    padding: 0
-}
-
 .sui-2-9-6 .sui-wrap .sui-box-body .sui-settings-box {
     padding: 20px;
     border: 1px solid #e6e6e6;
@@ -4051,51 +3936,6 @@
 
 .sui-2-9-6 .sui-wrap .sui-box-body .sui-description+.sui-settings-box {
     margin-top: 10px
-}
-
-.sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items .sui-box-settings-row {
-    margin: 0;
-    padding-top: 21px;
-    padding-right: 20px;
-    padding-left: 20px;
-    border-bottom: none
-}
-
-.sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items .sui-box-settings-row:after {
-    content: "";
-    height: 1px;
-    clear: both;
-    display: block;
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    background-color: #e6e6e6
-}
-
-.sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items .sui-box-settings-row:last-child,
-.sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items .sui-box-settings-row:last-of-type {
-    padding-bottom: 30px
-}
-
-.sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items .sui-box-settings-row:last-child:after,
-.sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items .sui-box-settings-row:last-of-type:after {
-    content: unset
-}
-
-@media (max-width:782px) {
-    .sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items .sui-box-settings-row:last-child,
-    .sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items .sui-box-settings-row:last-of-type {
-        padding-top: 20px
-    }
-}
-
-@media (min-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-box-body.sui-upsell-items .sui-box-settings-row {
-        padding-top: 31px;
-        padding-right: 30px;
-        padding-left: 30px
-    }
 }
 
 .sui-2-9-6 .sui-wrap .sui-box-selectors {
@@ -6011,13 +5851,11 @@
     color: #ff6d6d
 }
 
-.sui-2-9-6 .sui-wrap .sui-notice.sui-notice-purple .sui-notice-content,
-.sui-2-9-6 .sui-wrap .sui-notice.sui-notice-upsell .sui-notice-content {
+.sui-2-9-6 .sui-wrap .sui-notice.sui-notice-purple .sui-notice-content {
     box-shadow: inset 2px 0 0 0 #8d00b1, inset 0 0 0 1px #e6e6e6
 }
 
-.sui-2-9-6 .sui-wrap .sui-notice.sui-notice-purple .sui-notice-content .sui-notice-icon,
-.sui-2-9-6 .sui-wrap .sui-notice.sui-notice-upsell .sui-notice-content .sui-notice-icon {
+.sui-2-9-6 .sui-wrap .sui-notice.sui-notice-purple .sui-notice-content .sui-notice-icon {
     color: #8d00b1
 }
 
@@ -6067,8 +5905,7 @@
     box-shadow: 0 5px 25px 0 rgba(0, 0, 0, .15), inset 2px 0 0 0 #ff6d6d
 }
 
-.sui-2-9-6 .sui-wrap .sui-floating-notices .sui-notice.sui-notice-purple .sui-notice-content,
-.sui-2-9-6 .sui-wrap .sui-floating-notices .sui-notice.sui-notice-upsell .sui-notice-content {
+.sui-2-9-6 .sui-wrap .sui-floating-notices .sui-notice.sui-notice-purple .sui-notice-content {
     box-shadow: 0 5px 25px 0 rgba(0, 0, 0, .15), inset 2px 0 0 0 #8d00b1
 }
 
@@ -6090,30 +5927,11 @@
     color: #000
 }
 
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-blue .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-error .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-green .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-info .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-purple .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-red .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-success .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-upsell .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-warning .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-yellow .sui-notice-content {
+.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-blue .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-error .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-green .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-info .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-purple .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-red .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-success .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-warning .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-notice.sui-notice-yellow .sui-notice-content {
     box-shadow: inset 2px 0 0 0 #000, inset 0 0 0 1px #e6e6e6
 }
 
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-blue .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-error .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-green .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-info .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-purple .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-red .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-success .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-upsell .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-warning .sui-notice-content,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-yellow .sui-notice-content {
+.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-blue .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-error .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-green .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-info .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-purple .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-red .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-success .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-warning .sui-notice-content, .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-yellow .sui-notice-content {
     box-shadow: 0 5px 25px 0 rgba(0, 0, 0, .15), inset 2px 0 0 0 #000
 }
 
@@ -6162,8 +5980,7 @@
     box-shadow: inset -2px 0 0 0 #ff6d6d, inset 0 0 0 1px #e6e6e6
 }
 
-.sui-2-9-6[dir=rtl] .sui-wrap .sui-notice.sui-notice-purple .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap .sui-notice.sui-notice-upsell .sui-notice-content {
+.sui-2-9-6[dir=rtl] .sui-wrap .sui-notice.sui-notice-purple .sui-notice-content {
     box-shadow: inset -2px 0 0 0 #8d00b1, inset 0 0 0 1px #e6e6e6
 }
 
@@ -6191,8 +6008,7 @@
     box-shadow: 0 5px 25px 0 rgba(0, 0, 0, .15), inset -2px 0 0 0 #ff6d6d
 }
 
-.sui-2-9-6[dir=rtl] .sui-wrap .sui-floating-notices .sui-notice.sui-notice-purple .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap .sui-floating-notices .sui-notice.sui-notice-upsell .sui-notice-content {
+.sui-2-9-6[dir=rtl] .sui-wrap .sui-floating-notices .sui-notice.sui-notice-purple .sui-notice-content {
     box-shadow: 0 5px 25px 0 rgba(0, 0, 0, .15), inset -2px 0 0 0 #8d00b1
 }
 
@@ -6204,30 +6020,11 @@
     color: #000
 }
 
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-blue .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-error .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-green .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-info .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-purple .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-red .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-success .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-upsell .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-warning .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-yellow .sui-notice-content {
+.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-blue .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-error .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-green .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-info .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-purple .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-red .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-success .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-warning .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-notice.sui-notice-yellow .sui-notice-content {
     box-shadow: inset -2px 0 0 0 #000, inset 0 0 0 1px #e6e6e6
 }
 
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-blue .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-error .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-green .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-info .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-purple .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-red .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-success .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-upsell .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-warning .sui-notice-content,
-.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-yellow .sui-notice-content {
+.sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-blue .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-error .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-green .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-info .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-purple .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-red .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-success .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-warning .sui-notice-content, .sui-2-9-6[dir=rtl] .sui-wrap.sui-color-accessible .sui-floating-notices .sui-notice.sui-notice-yellow .sui-notice-content {
     box-shadow: 0 5px 25px 0 rgba(0, 0, 0, .15), inset -2px 0 0 0 #000
 }
 
@@ -7461,10 +7258,7 @@
     color: #333
 }
 
-.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-green,
-.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-success,
-.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-upgrade,
-.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-upsell {
+.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-green, .sui-2-9-6 .sui-wrap .sui-tag.sui-tag-success {
     background-color: #1abc9c;
     color: #fff
 }
@@ -7534,10 +7328,7 @@
     color: #fecf2f
 }
 
-.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-ghost.sui-tag-green,
-.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-ghost.sui-tag-success,
-.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-ghost.sui-tag-upgrade,
-.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-ghost.sui-tag-upsell {
+.sui-2-9-6 .sui-wrap .sui-tag.sui-tag-ghost.sui-tag-green, .sui-2-9-6 .sui-wrap .sui-tag.sui-tag-ghost.sui-tag-success {
     border-color: #d1f1ea;
     background-color: transparent;
     color: #1abc9c
@@ -10943,244 +10734,6 @@ fieldset[disabled] .sui-2-9-6 .sui-wrap .sui-multi-checkbox:hover {
 
 .sui-2-9-6 .sui-wrap .sui-footer-social li:last-child {
     margin-right: 0
-}
-
-.sui-2-9-6 .sui-wrap #sui-cross-sell-footer>div {
-    width: 100%;
-    text-align: center;
-    border-bottom: 1px solid #e6e6e6;
-    line-height: .1em;
-    margin: 10px 0 40px
-}
-
-.sui-2-9-6 .sui-wrap #sui-cross-sell-footer>div>span {
-    position: relative;
-    color: #888;
-    background-color: #f1f1f1;
-    padding: 0 30px;
-    font-size: 16px;
-    top: 8px
-}
-
-.sui-2-9-6 .sui-wrap #sui-cross-sell-footer h3 {
-    font-size: 22px;
-    font-weight: 700;
-    line-height: 30px;
-    text-transform: none
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules {
-    margin-top: 30px
-}
-
-@media (min-width:600px) and (max-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-col-md-4 {
-        display: -ms-flexbox;
-        display: flex
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules [class*=sui-cross-] {
-    min-height: 150px;
-    border-radius: 4px 4px 0 0;
-    background-size: cover;
-    background-position: 50%
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules [class*=sui-cross-]>span {
-    width: 56px;
-    height: 56px;
-    display: block;
-    border: 3px solid #fff;
-    border-radius: 50%;
-    position: relative;
-    top: 80px;
-    left: 15px;
-    box-shadow: 0 1px 10px 0 rgba(0, 0, 0, .25)
-}
-
-@media (min-width:600px) and (max-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules [class*=sui-cross-]>span {
-        top: 110px
-    }
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules [class*=sui-cross-]>span {
-        z-index: 1;
-        top: 45px;
-        left: 50%;
-        transform: translateX(-50%)
-    }
-}
-
-@media (min-width:600px) and (max-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules [class*=sui-cross-] {
-        width: 180px;
-        -ms-flex: none;
-        flex: none;
-        border-radius: 4px 0 0 4px
-    }
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules [class*=sui-cross-] {
-        height: 80px;
-        min-height: auto
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-cross-1 {
-    background-image: url(../images/plugins-smush.jpg)
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-cross-1>span {
-    background: url(../images/plugins-smush-icon.png) no-repeat 50%;
-    background-size: 50px 50px
-}
-
-@media only screen and (-webkit-min-device-pixel-ratio:2),
-only screen and (min--moz-device-pixel-ratio:2),
-only screen and (min-device-pixel-ratio:2),
-only screen and (min-resolution:2dppx),
-only screen and (min-resolution:192dpi) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-cross-1>span {
-        background-image: url(../images/plugins-smush-icon@2x.png)
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-cross-2 {
-    background-image: url(../images/plugins-defender.jpg)
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-cross-2>span {
-    background: url(../images/plugins-defender-icon.png) no-repeat 50%;
-    background-size: 50px 50px
-}
-
-@media only screen and (-webkit-min-device-pixel-ratio:2),
-only screen and (min--moz-device-pixel-ratio:2),
-only screen and (min-device-pixel-ratio:2),
-only screen and (min-resolution:2dppx),
-only screen and (min-resolution:192dpi) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-cross-2>span {
-        background-image: url(../images/plugins-defender-icon@2x.png)
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-cross-3 {
-    background-image: url(../images/plugins-smartcrawl.jpg)
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-cross-3>span {
-    background: url(../images/plugins-smartcrawl-icon.png) no-repeat 50%;
-    background-size: 50px 50px
-}
-
-@media only screen and (-webkit-min-device-pixel-ratio:2),
-only screen and (min--moz-device-pixel-ratio:2),
-only screen and (min-device-pixel-ratio:2),
-only screen and (min-resolution:2dppx),
-only screen and (min-resolution:192dpi) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-cross-3>span {
-        background-image: url(../images/plugins-smartcrawl-icon@2x.png)
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box {
-    margin-bottom: 0
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box h3 {
-    margin-top: 0;
-    font-size: 18px;
-    line-height: 30px;
-    font-weight: 700;
-    text-transform: none
-}
-
-@media (min-width:600px) and (max-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box h3 {
-        margin: 0;
-        min-height: auto
-    }
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box h3 {
-        min-height: auto
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box .sui-box-body {
-    padding: 30px;
-    border-radius: 0 0 4px 4px;
-    text-align: center
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box .sui-box-body p {
-    margin-bottom: 30px;
-    color: #888;
-    font-size: 13px;
-    line-height: 22px
-}
-
-@media (min-width:600px) and (max-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box .sui-box-body p {
-        margin-bottom: 14px
-    }
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box .sui-box-body p {
-        margin-bottom: 20px
-    }
-}
-
-@media (min-width:600px) and (max-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box .sui-box-body {
-        text-align: left
-    }
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box .sui-box-body {
-        padding: 26px 20px 20px
-    }
-}
-
-@media (min-width:600px) and (max-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-cross-sell-modules .sui-box {
-        border-radius: 0 4px 4px 0
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-bottom {
-    text-align: center;
-    margin-top: 50px
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-bottom h3 {
-    font-size: 22px;
-    font-weight: 700;
-    line-height: 30px;
-    text-transform: none
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-bottom p {
-    max-width: 500px;
-    margin: 20px auto 30px
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-bottom .sui-button {
-    margin: 0
-}
-
-.sui-2-9-6 .sui-wrap .sui-cross-sell-bottom img {
-    display: block;
-    height: auto;
-    max-width: 100%;
-    margin: 30px auto 0
 }
 
 .sui-2-9-6 #wpfooter {
@@ -17507,290 +17060,6 @@ html.sui-has-overlay {
     color: #ddd
 }
 
-.sui-2-9-6 .sui-wrap .sui-upgrade-page {
-    background: #fafafa;
-    margin: -30px -30px 60px
-}
-
-@media (max-width:783px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page {
-        margin: -21px -10px 0
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page__container {
-    max-width: 1140px;
-    margin: auto;
-    display: -ms-flexbox;
-    display: flex
-}
-
-@media (max-width:800px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page__container {
-        -ms-flex-wrap: wrap;
-        flex-wrap: wrap
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-header {
-    background: #fff;
-    margin-bottom: 60px
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-header {
-        margin-bottom: 40px
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-header__content {
-    padding: 60px 60px 60px 0;
-    width: 50%
-}
-
-@media (max-width:1440px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-header__content {
-        padding: 60px 30px 50px 60px
-    }
-}
-
-@media (max-width:800px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-header__content {
-        -ms-flex-order: 1;
-        order: 1;
-        width: 100%
-    }
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-header__content {
-        padding: 40px 20px
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-header__content h1 {
-    font-size: 28px;
-    font-family: Roboto, Arial, sans-serif
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-header__content p:first-of-type {
-    margin-top: 10px
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-header__image {
-    background-image: url(../images/pstoolkit-pro@2x.png);
-    background-size: cover;
-    background-position: 50%;
-    background-repeat: no-repeat;
-    width: 50%
-}
-
-@media (max-width:800px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-header__image {
-        background-image: url(../images/pstoolkit-pro-sm@1x.png);
-        width: 100%;
-        -ms-flex-order: 0;
-        order: 0;
-        height: 250px
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-header .sui-reviews {
-    margin-top: 60px
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-header .sui-reviews {
-        margin-top: 40px
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-features__header {
-    text-align: center
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-features__header h2 {
-    font-family: Roboto, Arial, sans-serif;
-    font-size: 28px;
-    color: #333;
-    line-height: 40px;
-    margin-bottom: 0
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-features__header p {
-    margin-top: 5px
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-features__items {
-    display: -ms-flexbox;
-    display: flex;
-    -ms-flex-wrap: wrap;
-    flex-wrap: wrap;
-    padding: 30px
-}
-
-@media (min-width:1440px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-features__items {
-        margin: 0 -60px
-    }
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-features__items {
-        padding: 0;
-        margin: 40px 0
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-features__item {
-    -ms-flex: 0 0 50%;
-    flex: 0 0 50%;
-    max-width: 50%;
-    padding: 30px
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-features__item {
-        -ms-flex: 0 0 100%;
-        flex: 0 0 100%;
-        max-width: 100%;
-        padding: 20px;
-        text-align: center
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-features__item i {
-    height: 44px;
-    width: 44px;
-    text-align: center;
-    background: #f9e1ff;
-    border-radius: 50%;
-    font-size: 20px
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-features__item i:before {
-    color: #8d00b1;
-    line-height: 44px
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-features__item h3 {
-    font-family: Roboto, Arial, sans-serif;
-    margin-bottom: 0
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-features__item p:first-of-type {
-    margin-top: 0
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-cta {
-    background: #fff;
-    padding: 60px;
-    margin-bottom: 60px
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-cta {
-        padding: 40px 20px;
-        margin-bottom: 40px
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-cta__inner {
-    max-width: 600px;
-    margin: auto;
-    text-align: center
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-cta__inner h2 {
-    font-family: Roboto, Arial, sans-serif;
-    font-size: 28px;
-    color: #333;
-    line-height: 40px;
-    margin-bottom: 0
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-cta__inner a {
-    display: block;
-    font-size: 13px;
-    color: #888;
-    line-height: 22px;
-    margin-top: 15px
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-cta__inner a:focus,
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-cta__inner a:hover {
-    color: #666
-}
-
-.sui-2-9-6 .sui-wrap .sui-upgrade-page-cta__inner .sui-hidden-desktop {
-    display: none
-}
-
-@media (max-width:600px) {
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-cta__inner .sui-hidden-desktop {
-        display: inline-block
-    }
-    .sui-2-9-6 .sui-wrap .sui-upgrade-page-cta__inner .sui-button:not(.sui-hidden-desktop) {
-        display: none
-    }
-}
-
-.sui-2-9-6 .sui-wrap .sui-reviews {
-    margin-left: 25px
-}
-
-.sui-2-9-6 .sui-wrap .sui-reviews__stars {
-    position: relative;
-    margin-right: 5px
-}
-
-.sui-2-9-6 .sui-wrap .sui-reviews__stars:before {
-    content: "'";
-    position: absolute;
-    top: -12px;
-    left: -25px;
-    color: #aaa
-}
-
-.sui-2-9-6 .sui-wrap .sui-reviews__stars i:before {
-    color: #fecf2f
-}
-
-.sui-2-9-6 .sui-wrap .sui-reviews__rating {
-    color: #888;
-    font-size: 13px;
-    line-height: 22px;
-    vertical-align: text-bottom;
-    display: inline-block
-}
-
-.sui-2-9-6 .sui-wrap .sui-reviews a.sui-reviews__link {
-    display: block;
-    color: #888;
-    font-size: 13px;
-    line-height: 22px;
-    font-weight: 400;
-    font-style: italic
-}
-
-.sui-2-9-6 .sui-wrap .sui-reviews a.sui-reviews__link:focus,
-.sui-2-9-6 .sui-wrap .sui-reviews a.sui-reviews__link:focus i:before,
-.sui-2-9-6 .sui-wrap .sui-reviews a.sui-reviews__link:hover,
-.sui-2-9-6 .sui-wrap .sui-reviews a.sui-reviews__link:hover i:before {
-    color: #666
-}
-
-.sui-2-9-6 .sui-wrap .sui-reviews a.sui-reviews__link i {
-    margin-left: 5px;
-    font-size: 12px;
-    line-height: 22px;
-    vertical-align: middle
-}
-
-.sui-2-9-6 .sui-wrap .sui-reviews a.sui-reviews__link i:before {
-    color: #888
-}
-
 .sui-2-9-6 .sui-wrap select.sui-search+.select2 {
     width: 100%!important;
     display: block
@@ -18200,14 +17469,6 @@ html.sui-has-overlay {
     color: #000
 }
 
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-upsell-row .sui-upsell-notice p {
-    border-left: 2px solid #000
-}
-
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-upsell-row .sui-upsell-notice p:first-of-type:before {
-    color: #000
-}
-
 .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-dialog-close:before,
 .sui-2-9-6 .sui-wrap.sui-color-accessible [class*=sui-icon-]:before {
     color: #000!important
@@ -18389,18 +17650,6 @@ html.sui-has-overlay {
 .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-button.sui-button-ghost {
     padding: 7px 16px;
     border: 0
-}
-
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-button-icon:not(.sui-button).sui-button-upsell,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-button.sui-button-upsell {
-    background: #fff!important;
-    color: #000!important;
-    border-color: #000
-}
-
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-button-icon:not(.sui-button).sui-button-upsell:hover,
-.sui-2-9-6 .sui-wrap.sui-color-accessible .sui-button.sui-button-upsell:hover {
-    border-color: #000
 }
 
 .sui-2-9-6 .sui-wrap.sui-color-accessible .sui-list .sui-list-detail,

@@ -39,9 +39,6 @@ if ( isset( $modules['data'] ) ) {
 	</div>
 	<div class="sui-col-sm-12 sui-col-md-6">
 <?php
-/*if ( ! PSToolkit_Helper::is_member() ) {
-	$this->render( 'admin/dashboard/modules/upsell' );
-}*/
 $set = array( 'admin', 'emails', 'utilities' );
 foreach ( $set as $one ) {
 	if ( ! isset( $groups[ $one ] ) ) {

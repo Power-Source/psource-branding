@@ -55,4 +55,6 @@ copy_if_exists "$SOURCE_DIR/js/wp-color-picker-alpha-modern.js" "$PLUGIN_DIR/ext
 copy_if_exists "$SOURCE_DIR/js/choices.min.js" "$PLUGIN_DIR/external/choices/choices.min.js"
 copy_if_exists "$SOURCE_DIR/css/choices.min.css" "$PLUGIN_DIR/assets/css/vendor/choices.min.css"
 
+node "$PLUGIN_DIR/scripts/strip-shared-ui-promotions.js"
+
 echo "Shared UI sync complete for psource-branding"

@@ -2,9 +2,10 @@
 Contributors: DerN3rd (PSOURCE)
 Author URI: https://github.com/Power-Source
 Tags: classicpress-plugin, classicpress, white label classicpress, custom login page, login page customizer, whitelabel, customize system emails, customize default emails, rebrand, rebranding, coming soon page, maintenance mode, under construction page, coming soon template, login screen
-Requires at least: 4.6
+Requires at least: 6.0
+Requires CP: 2.7
 Tested up to: 7.1
-ClassiPress: 2.7.0
+ClassiPress: 2.8.0
 Stable tag: 1.0.7
 Requires PHP: 8.0.0
 License: GPL v2 - http://www.gnu.org/licenses/old-licenses/gpl-2.0.html

@@ -16,22 +16,6 @@
   display: inline-table;
   float: right;
 }
-.pstoolkit-admin-page #pstoolkit-dashboard-widget-upsell .sui-icon-check:before {
-  color: #8D00B1;
-  margin-right: 10px;
-  vertical-align: sub;
-}
-.pstoolkit-admin-page #pstoolkit-dashboard-widget-upsell .sui-box-body li {
-  font-weight: 500;
-  color: #333;
-}
-.pstoolkit-admin-page #pstoolkit-dashboard-widget-upsell .pstoolkit_u_logo {
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 20px auto;
-  width: 36px;
-  height: 34px;
-}
 .pstoolkit-admin-page #pstoolkit-dashboard-widget-admin .dashicons {
   margin-right: 10px;
   line-height: 20px;

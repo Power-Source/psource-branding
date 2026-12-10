@@ -536,9 +536,6 @@
 .pstoolkit-admin-page .sui-wrap.sui-wrap-pstoolkit .sui-pagination-wrap.one-page .sui-pagination {
   display: none;
 }
-.pstoolkit-admin-page .sui-wrap.sui-wrap-pstoolkit .sui-upgrade-page-header__image {
-  background-position: 50% 10%;
-}
 .pstoolkit-admin-page.pstoolkit-import #wpwrap {
   background-color: #fff;
 }
