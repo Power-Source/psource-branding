@@ -1,10 +1,10 @@
 <?php
 /*
 Plugin Name: PSOURCE Toolkit
-Plugin URI: https://psource.eimen.net/wiki/psource-toolkit-dokumentation/
+Plugin URI: https://psource.eimen.net/psource/psource-toolkit/
 Description: Eine komplette White-Label- und Branding-Lösung für Multisite. Adminbar, Loginsreens, Wartungsmodus, Favicons, Entfernen von ClassicPress-Links und Branding und vielem mehr.
 Author: PSOURCE
-Version: 1.0.6
+Version: 1.0.7
 Author URI: https://psource.eimen.net
 Text Domain: ub
 Domain Path: /languages

@@ -1,3 +1,5 @@
+**Deutsch** | [English](./DEVELOPMENT.md)
+
 # Entwicklerdokumentation
 
 Diese Anleitung richtet sich an Mitwirkende, die das PSOURCE Toolkit lokal entwickeln, testen oder bauen. Das [Benutzerhandbuch](./HANDBUCH.md) erklärt die Bedienung; der [Produktüberblick](../README.md) beschreibt Funktionen und Installation.

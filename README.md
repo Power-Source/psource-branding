@@ -14,10 +14,10 @@ White-Label- und Branding-Toolkit für Anmeldeseiten, Administration, E-Mails un
 
 **Deutsch** | [English](README.en.md)
 
-[![Version](https://img.shields.io/badge/Version-1.0.6-2271b1?style=flat-square)](readme.txt)
+[![Version](https://img.shields.io/badge/Version-1.0.7-2271b1?style=flat-square)](readme.txt)
 ![PHP](https://img.shields.io/badge/PHP-8.0%2B-777bb4?style=flat-square&logo=php&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-bis%207.1.0-21759b?style=flat-square&logo=wordpress&logoColor=white)
-![ClassicPress](https://img.shields.io/badge/ClassicPress-2.7.0-03768e?style=flat-square)
+![WordPress](https://img.shields.io/badge/WordPress-bis%207.1.4-21759b?style=flat-square&logo=wordpress&logoColor=white)
+![ClassicPress](https://img.shields.io/badge/ClassicPress-2.8.0-03768e?style=flat-square)
 [![Lizenz](https://img.shields.io/badge/Lizenz-GPL--2.0--or--later-2ea44f?style=flat-square)](https://www.gnu.org/licenses/gpl-2.0.html)
 
 ---
@@ -139,7 +139,7 @@ Hinweis für Mitwirkende: Das Feld `license` in [`package.json`](./package.json)
 
 <div align="center">
 
-**PSOURCE Toolkit** · Entwickelt von [PSOURCE](https://github.com/Power-Source)
+**PSOURCE Toolkit** · Entwickelt von [PSOURCE](https://psource.eimen.net)
 
 Eine individuelle Oberfläche beginnt nicht erst im Frontend.
 

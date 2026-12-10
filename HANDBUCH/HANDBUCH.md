@@ -1,3 +1,5 @@
+**Deutsch** | [English](./MANUAL.md)
+
 # PSOURCE Toolkit – Benutzerhandbuch
 
 Dieses Handbuch beschreibt die praktische Bedienung des PSOURCE Toolkit in ClassicPress und WordPress. Es richtet sich an Netzwerkadministratoren, Websiteadministratoren und Personen, die das Erscheinungsbild oder die E-Mail-Ausgabe einer Installation betreuen.

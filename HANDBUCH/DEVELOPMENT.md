@@ -1,3 +1,5 @@
+[Deutsch](./ENTWICKLUNG.md) | **English**
+
 # Development guide
 
 This guide is for contributors who develop, test, or build PSOURCE Toolkit locally. The [user manual](./HANDBUCH.md) covers plugin usage; the [product overview](../README.en.md) describes its features and installation.

@@ -1,6 +1,8 @@
+**Deutsch** | [English](./README.en.md)
+
 # PSOURCE Toolkit – Kurzüberblick
 
-> Dies ist die kompakte Produkt- und Modulübersicht. Das ausführliche Benutzerhandbuch mit Schritt-für-Schritt-Anleitungen findest Du in [HANDBUCH.md](./HANDBUCH.md).
+> Dies ist die kompakte Produkt- und Modulübersicht. Das ausführliche Benutzerhandbuch mit Schritt-für-Schritt-Anleitungen findest Du in [HANDBUCH.md](./HANDBUCH.md) oder auf [Englisch](./MANUAL.md).
 
 Das PSOURCE Toolkit bündelt Branding- und Verwaltungsfunktionen für ClassicPress-Websites und Netzwerke. Die verfügbaren Menüpunkte und Module richten sich nach dem aktuellen Website-Kontext und den vergebenen Berechtigungen.
 
